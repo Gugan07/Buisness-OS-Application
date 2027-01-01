@@ -1,6 +1,17 @@
 # Dependencies
 node_modules/
 
+# Generated Prisma client
+backend/generated/
+backend/src/generated/
+
+# Agent files
+**/AGENTS.md
+**/CLAUDE.md
+
+# TypeScript build info
+*.tsbuildinfo
+
 # Environment variables
 .env
 .env.local
